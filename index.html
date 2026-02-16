@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Transit Inc</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e6f2ff; /* new background color */
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+        .title-box {
+            background: #0066cc; /* new title box color */
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            font-size: 36px;
+            color: white;
+        }
+        h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+        .blog-box {
+            background: white;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        h2 {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #0066cc; /* heading color */
+        }
+        p, li {
+            font-size: 16px;
+            color: #444;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        #progressBar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 5px;
+            width: 0;
+            background: #0066cc; /* progress bar color */
+            z-index: 9999;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div id="progressBar"></div>
+<script>
+window.addEventListener('scroll', function(){
+    let h = document.documentElement;
+    let sc = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    document.getElementById('progressBar').style.width = sc + '%';
+});
+</script>
+
+<div class="container">
+    <div class="title-box">
+        <h1>Al Transit Inc</h1>
+    </div>
+
+    <div class="blog-box">
+        <p>Al Transit Inc is a transportation and logistics company based in Dallas, Texas, known for providing dependable services in freight movement, container storage, and equipment parking. Founded with the goal of offering professional and efficient solutions, the company has built a reputation as a trusted partner for businesses seeking secure and well‑managed transportation and storage operations. Learn more about <a href="https://www.altransit.com/">al transit inc</a> on their official site.</p>
+
+        <h2>The Origins and Growth of Al Transit Inc</h2>
+        <p>Since its inception, Al Transit Inc has focused on serving the needs of local and regional clients in the Dallas‑Fort Worth area. Situated in Southeast Dallas, the company operates from a secure facility uniquely positioned to support trucking, container storage, and chassis parking. Over the years, Al Transit Inc has expanded its services to cater to a broad range of business logistics requirements, making it a reliable choice for companies with varying operational needs.</p>
+
+        <h2>Transportation and Freight Services</h2>
+        <p>At the core of Al Transit Inc’s offerings is its transportation service. The company specializes in local freight transportation with a service range that accommodates journeys of up to 180 miles in one direction. This range allows the company to support clients with regional delivery needs, including drayage services that involve moving cargo efficiently between ports, storage facilities, and final destinations. Professional drivers and a coordinated logistics team ensure that shipments are handled safely and on time, meeting the expectations of businesses that rely on timely freight movement.</p>
+
+        <h2>Secure Trailer and Container Parking</h2>
+        <p>In addition to transportation, Al Transit Inc offers secure trailer and chassis parking solutions. The company’s facility provides monitored and protected parking space for equipment both in the short and long term. This service is particularly beneficial for businesses that need reliable storage for trailers, chassis, and other freight equipment when not in use or during transitional periods in logistics planning. The secure nature of these facilities gives clients peace of mind about the safety of their assets.</p>
+
+        <h2>Comprehensive Container Storage Solutions</h2>
+        <p>Al Transit Inc also supports businesses through container storage services. Its strategically located facility allows easy access for trucks and transport equipment, creating a convenient hub for clients to store containers. Flexible storage terms and competitive pricing make this an attractive service for companies that require dependable space for their freight containers without compromising on security or accessibility.</p>
+
+        <h2>Commitment to Clients and Local Industry</h2>
+        <p>More than just a transportation provider, Al Transit Inc positions itself as a partner in its clients’ success. The company emphasizes professionalism, transparency, and reliability in all its interactions. Over the years, it has served many businesses and continues to support regional commerce by meeting logistics challenges with tailored solutions. By combining storage, transportation, and parking services under one roof, Al Transit Inc strives to simplify logistics for its customers.</p>
+
+        <h2>Conclusion – A Multi‑Faceted Logistics Partner</h2>
+        <p>Al Transit Inc has developed into a multifaceted logistics provider that supports transportation, equipment storage, and parking services for its clients. Its focus on secure facilities, experienced personnel, and flexible solutions makes it a valuable choice for businesses in need of dependable logistics support. Through its continued commitment to quality service, Al Transit Inc remains a noteworthy contributor to the regional logistics landscape.</p>
+
+        <p>Visit the official website here: <a href="https://www.altransit.com/">https://www.altransit.com/</a></p>
+    </div>
+</div>
+
+</body>
+</html>
+
+
